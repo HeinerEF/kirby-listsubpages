@@ -72,7 +72,7 @@ The plugin includes German and English language support.
 
 Place your translation PHP files for other languages in the plugin's "./translations" subfolder.
 
-That's it, **no** configuration needed. This will work for websites with or without multilanguage support.
+That's it, **no** configuration needed. This all will work for websites with or without multilanguage support.
 
 ## Options
 
