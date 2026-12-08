@@ -235,7 +235,8 @@ Output a specially formatted table of contents
 
 ## Requirements
 
-This plugin was built using **Kirby 3.x** and updated up to **Kirby 5.x**.
+This plugin was built using **Kirby 3.x** and updated up to **Kirby 5.x** and **Kirby 6.x**.
+
 It does not work as is with older versions of Kirby.
 
 ## Disclaimer
