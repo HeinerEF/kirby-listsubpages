@@ -68,11 +68,11 @@ git submodule add https://github.com/HeinerEF/kirby-listsubpages.git site/plugin
 ## Setup
 ### Languages
 
-The plugin includes German and English language support for websites with or without multilanguage support.
+The plugin includes German and English language support.
 
 Place your translation PHP files for other languages in the plugin's "./translations" subfolder.
 
-That's it, **no** configuration needed.
+That's it, **no** configuration needed. This will work for websites with or without multilanguage support.
 
 ## Options
 
