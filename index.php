@@ -1,8 +1,9 @@
 <?php
       // \site\plugins\heineref_listsubpages\index.php
 
-      // last update 03.10.2026 by HeinerEF (new plugin structure by Nico)
-      // update      30.09.2026 by HeinerEF some updates
+      // last update 08.12.2026 by HeinerEF (some changes)
+      // update      03.10.2026 by HeinerEF (new plugin structure by Nico)
+      //             30.09.2026 by HeinerEF some updates
       //             01.08.2026 by HeinerEF some updates
       //             26.07.2026 by HeinerEF add some new options
       //             31.05.2026 by HeinerEF update README.md and here
