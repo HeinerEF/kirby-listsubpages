@@ -119,7 +119,7 @@ Kirby::plugin(
 
           if($subpages->count() > 0) {
 
-            $showstatuses = option('HeinerEF.listsubpages.showstatuses', TRUE);
+            $showstatuses = option('HeinerEF.listsubpages.showstatuses', true);
             if($nostatuses) {
               $showstatuses = FALSE;
             };
