@@ -121,7 +121,7 @@ Kirby::plugin(
 
             $showstatuses = option('HeinerEF.listsubpages.showstatuses', true);
             if($nostatuses) {
-              $showstatuses = FALSE;
+              $showstatuses = false;
             };
 
             // ol = numbered list, ul = bullet point (unordered list)
