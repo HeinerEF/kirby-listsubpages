@@ -66,10 +66,11 @@ git submodule add https://github.com/HeinerEF/kirby-listsubpages.git site/plugin
 
 
 ## Setup
+### Languages
 
-### Other translations
+The plugin includes German and English language support for the Blueprint.
 
-Put your translations files to other languages (must be php files) into the Plugin subfolder `./translations`.
+Place your translation PHP files for other languages in the plugin's "./translations" subfolder.
 
 That's it, **no** configuration needed.
 
