@@ -3,9 +3,10 @@
   "description": "The KirbyTag “listsubpages” generates a list of all subpages — e.g. the visible ones — in the form of a link list",
   "type": "kirby-plugin",
   "version": "1.0.0",
-  "time": "2026-10-04",
+  "time": "2026-12-08",
   "license": "MIT",
   "keywords": [
+    "kirby6",
     "kirby5",
     "kirby4",
     "kirby3",
@@ -33,7 +34,7 @@
   "extra": {
     "installer-name": "heineref_listsubpages",
     "kirby": {
-      "compatible": "^3.0 || ^4.0 || ^5.0"
+      "compatible": "^3.0 || ^4.0 || ^5.0 || ^6.0"
     }
   }
 }
