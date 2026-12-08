@@ -115,16 +115,16 @@ Kirby::plugin(
             $subpages = $subpages->flip(); // returns the elements in reverse order
           };
 
-          $showstatuses = option('HeinerEF.listsubpages.showstatuses', TRUE);
-          if($nostatuses) {
-            $showstatuses = FALSE;
-          };
-
-          // ol = numbered list, ul = bullet point (unordered list)
-          $listtag = option('HeinerEF.listsubpages.listtag', $listtag);
-
 
           if($subpages->count() > 0) {
+
+            $showstatuses = option('HeinerEF.listsubpages.showstatuses', TRUE);
+            if($nostatuses) {
+              $showstatuses = FALSE;
+            };
+
+            // ol = numbered list, ul = bullet point (unordered list)
+            $listtag = option('HeinerEF.listsubpages.listtag', $listtag);
 
             if($kirby->multilang()) :
               $mylocale = $kirby->languageCode();
