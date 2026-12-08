@@ -12,7 +12,7 @@ For this reason, the heading (e.g. "Select the desired page:") is also displayed
 
 ### A basic example:
 
-This basic example uses a *hypothetical* webpage, which has three subpages.
+This basic example uses a *hypothetical* webpage, which has three subpages, named "Subpage 1", "Subpage 2" and "Subpage 3".
 
 Insert a table of contents for all *visible* "subpages" that are formatted as links in a *textarea* field in the panel
 
