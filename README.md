@@ -251,4 +251,4 @@ It is not permitted to use this plugin in any project that promotes racism, sexi
 
 ## Credits
 
-- [Bastian Allgeier](https://github.com/bastianallgeier) for Kirby and its KirbyTags
+- [Bastian Allgeier](https://github.com/bastianallgeier) and his team for Kirby and its KirbyTags
