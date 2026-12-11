@@ -2,8 +2,8 @@
   "name": "heineref/kirby-listsubpages",
   "description": "The KirbyTag “listsubpages” generates a list of all subpages — e.g. the visible ones — in the form of a link list",
   "type": "kirby-plugin",
-  "version": "1.0.1",
-  "time": "2026-12-08",
+  "version": "1.1.0",
+  "time": "2026-12-11",
   "license": "MIT",
   "keywords": [
     "kirby6",
